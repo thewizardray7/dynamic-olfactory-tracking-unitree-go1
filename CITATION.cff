@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference this academic project, please cite the final report and all four authors."
+title: "Dynamic Olfactory Tracking with Unitree Go1: A Simulation-First Navigation Framework with Hardware Odor Classification Prototype"
+type: software
+version: 1.0.0
+date-released: 2026-05-03
+authors:
+  - family-names: Liu
+    given-names: Chang
+  - family-names: Wang
+    given-names: Jianyu
+  - family-names: Jian
+    given-names: Shengtian
+  - family-names: Zhou
+    given-names: Tiancheng
+repository-code: "https://github.com/thewizardray7/dynamic-olfactory-tracking-unitree-go1"
+url: "https://github.com/thewizardray7/dynamic-olfactory-tracking-unitree-go1"
+keywords:
+  - quadruped robotics
+  - Unitree Go1
+  - robotic olfaction
+  - gas source localization
+  - MuJoCo
+  - reinforcement learning
+  - PPO
+  - Edge Impulse
+

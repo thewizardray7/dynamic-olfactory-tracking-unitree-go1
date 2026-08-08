@@ -1,0 +1,6 @@
+*.ipynb linguist-language=Jupyter Notebook
+*.ino linguist-language=C++
+*.pth binary
+*.pdf binary
+*.csv text eol=lf
+

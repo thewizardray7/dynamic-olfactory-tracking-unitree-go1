@@ -1,0 +1,13 @@
+numpy>=2.2,<3
+mujoco>=3.3,<4
+gymnasium>=1.2,<2
+stable-baselines3[extra]>=2.8,<3
+torch>=2.7
+imageio>=2.37
+imageio-ffmpeg>=0.6
+mediapy>=1.2
+pandas>=2.2
+matplotlib>=3.10
+ipython>=8
+jupyter>=1
+
